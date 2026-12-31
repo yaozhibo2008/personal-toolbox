@@ -59,11 +59,20 @@ export function LotteryTool() {
       ctx.fill()
       ctx.save()
       ctx.translate(cx, cy)
-      ctx.rotate(start + slice / 2)
+      const mid = start + slice / 2
+      ctx.rotate(mid)
       ctx.fillStyle = '#fff'
       ctx.font = 'bold 16px sans-serif'
-      ctx.textAlign = 'right'
-      ctx.fillText(option.slice(0, 8), radius - 16, 6)
+      // 转到左半圈时把文字翻过来，避免看起来是倒的
+      const normalized = ((mid % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2)
+      if (normalized > Math.PI / 2 && normalized < (Math.PI * 3) / 2) {
+        ctx.rotate(Math.PI)
+        ctx.textAlign = 'left'
+        ctx.fillText(option.slice(0, 8), -(radius - 16), 6)
+      } else {
+        ctx.textAlign = 'right'
+        ctx.fillText(option.slice(0, 8), radius - 16, 6)
+      }
       ctx.restore()
     })
     ctx.beginPath()
