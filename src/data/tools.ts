@@ -145,6 +145,41 @@ export const TOOLS: ToolMeta[] = [
     summary: '英文和摩斯电码互相翻译，还能在本地播放滴答声。',
     keywords: ['摩斯', '电码', 'morse', 'sos', '滴答'],
   },
+  {
+    id: 'lottery',
+    name: '抽奖转盘',
+    category: '效率生活',
+    summary: '自定义选项后转动转盘，随机抽出一个结果。',
+    keywords: ['抽奖', '转盘', '随机', '吃什么', '决定'],
+  },
+  {
+    id: 'pomodoro',
+    name: '番茄钟',
+    category: '效率生活',
+    summary: '专注一段时间再休息，帮你把工作和休息节奏固定下来。',
+    keywords: ['番茄', '专注', '计时', '休息', 'pomodoro'],
+  },
+  {
+    id: 'todo',
+    name: '待办清单',
+    category: '效率生活',
+    summary: '记下要做的事，按优先级和分类筛选，数据存在本机。',
+    keywords: ['待办', 'todo', '清单', '任务', '备忘'],
+  },
+  {
+    id: 'ledger',
+    name: '记账本',
+    category: '效率生活',
+    summary: '记录收入支出，查看结余和分类占比，可导出 CSV。',
+    keywords: ['记账', '账本', '收入', '支出', 'csv'],
+  },
+  {
+    id: 'pwdcheck',
+    name: '密码强度',
+    category: '安全实用',
+    summary: '本地检测密码强度、信息熵和常见弱点，不会上传。',
+    keywords: ['密码', '强度', '检测', '熵', '弱密码'],
+  },
 ]
 
-export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用', '换算计算'] as const
+export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用', '换算计算', '效率生活'] as const

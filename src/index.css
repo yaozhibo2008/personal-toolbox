@@ -713,6 +713,120 @@ td {
   line-height: 1.8;
 }
 
+.lottery-box {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+
+.lottery-canvas {
+  width: min(100%, 320px);
+  height: auto;
+}
+
+.modal-mask {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: grid;
+  place-items: center;
+  z-index: 40;
+  padding: 16px;
+}
+
+.modal-card {
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 24px;
+  min-width: min(280px, 100%);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.pomo-wrap {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.pomo-ring {
+  width: min(240px, 70vw);
+  height: min(240px, 70vw);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(var(--accent) var(--pomo), var(--line) 0);
+}
+
+.pomo-ring > div {
+  width: 78%;
+  height: 78%;
+  border-radius: 50%;
+  background: var(--surface);
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.todo-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 12px;
+  background: var(--surface-2);
+  border-radius: 12px;
+}
+
+.todo-item.is-done .todo-title {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+.todo-title {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  padding: 0;
+}
+
+.grow-field {
+  flex: 1 1 180px;
+}
+
+.bar-row {
+  display: grid;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.bar-track {
+  height: 10px;
+  background: var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-track span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+
+@media (max-width: 719px) {
+  .todo-item {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+}
+
 .menu-btn {
   display: inline-flex;
 }

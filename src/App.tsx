@@ -12,15 +12,20 @@ import { HashTool } from './tools/HashTool'
 import { ImageTool } from './tools/ImageTool'
 import { JsonTool } from './tools/JsonTool'
 import { JwtTool } from './tools/JwtTool'
+import { LedgerTool } from './tools/LedgerTool'
+import { LotteryTool } from './tools/LotteryTool'
 import { MarkdownTool } from './tools/MarkdownTool'
 import { MdTableTool } from './tools/MdTableTool'
 import { MorseTool } from './tools/MorseTool'
 import { PasswordTool } from './tools/PasswordTool'
+import { PomodoroTool } from './tools/PomodoroTool'
+import { PwdCheckTool } from './tools/PwdCheckTool'
 import { QrTool } from './tools/QrTool'
 import { RadixTool } from './tools/RadixTool'
 import { RegexTool } from './tools/RegexTool'
 import { TextTool } from './tools/TextTool'
 import { TimestampTool } from './tools/TimestampTool'
+import { TodoTool } from './tools/TodoTool'
 import { UnitTool } from './tools/UnitTool'
 import { UuidTool } from './tools/UuidTool'
 
@@ -67,6 +72,16 @@ function renderTool(id: ToolId) {
       return <RadixTool />
     case 'morse':
       return <MorseTool />
+    case 'lottery':
+      return <LotteryTool />
+    case 'pomodoro':
+      return <PomodoroTool />
+    case 'todo':
+      return <TodoTool />
+    case 'ledger':
+      return <LedgerTool />
+    case 'pwdcheck':
+      return <PwdCheckTool />
   }
 }
 
