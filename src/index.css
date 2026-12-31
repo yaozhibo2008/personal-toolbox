@@ -1102,3 +1102,76 @@ td {
   border-color: var(--accent);
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent);
 }
+
+.typing-board {
+  margin: 12px 0;
+  padding: 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+  font-size: 18px;
+}
+
+.typing-ch.is-ok {
+  color: var(--ok);
+}
+
+.typing-ch.is-bad {
+  color: var(--warn);
+  background: color-mix(in srgb, var(--warn) 18%, transparent);
+  border-radius: 4px;
+}
+
+.typing-ch.is-cur {
+  background: var(--mark);
+  border-radius: 4px;
+}
+
+.typing-ch.is-todo {
+  color: var(--muted);
+}
+
+.bmi-scale {
+  position: relative;
+  margin: 16px 0 8px;
+  padding-bottom: 8px;
+}
+
+.bmi-scale-bar {
+  display: flex;
+  height: 18px;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bmi-seg {
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  color: #fff;
+}
+
+.bmi-seg.thin { width: 17.5%; background: #5b8def; }
+.bmi-seg.normal { width: 27.5%; background: #1f7a46; }
+.bmi-seg.over { width: 20%; background: #c47b12; }
+.bmi-seg.obese { width: 35%; background: #9b3d12; }
+
+.bmi-marker {
+  position: absolute;
+  top: -4px;
+  width: 4px;
+  height: 26px;
+  margin-left: -2px;
+  background: var(--ink);
+  border-radius: 4px;
+}
+
+.bmi-scale-labels {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 6px;
+}

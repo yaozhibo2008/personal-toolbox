@@ -6,6 +6,7 @@ import type { ToolCategory, ToolId } from './types'
 import { CodecTool } from './tools/CodecTool'
 import { ColorTool } from './tools/ColorTool'
 import { AudioCutTool } from './tools/AudioCutTool'
+import { BmiTool } from './tools/BmiTool'
 import { CountdownTool } from './tools/CountdownTool'
 import { CronTool } from './tools/CronTool'
 import { CropTool } from './tools/CropTool'
@@ -36,6 +37,7 @@ import { SubnetTool } from './tools/SubnetTool'
 import { TextTool } from './tools/TextTool'
 import { TimestampTool } from './tools/TimestampTool'
 import { TodoTool } from './tools/TodoTool'
+import { TypingTool } from './tools/TypingTool'
 import { TtsTool } from './tools/TtsTool'
 import { UnitTool } from './tools/UnitTool'
 import { UuidTool } from './tools/UuidTool'
@@ -121,6 +123,10 @@ function renderTool(id: ToolId) {
       return <ShadowTool />
     case 'flexplay':
       return <FlexPlayTool />
+    case 'typing':
+      return <TypingTool />
+    case 'bmi':
+      return <BmiTool />
   }
 }
 

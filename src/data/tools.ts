@@ -271,6 +271,20 @@ export const TOOLS: ToolMeta[] = [
     summary: '交互调整 Flex 容器和子项，实时预览并复制 CSS。',
     keywords: ['flex', '布局', 'flexbox', 'playground', 'css'],
   },
+  {
+    id: 'typing',
+    name: '打字速度测试',
+    category: '效率生活',
+    summary: '对照短文练习打字，实时显示速度、准确率，并保存个人最佳。',
+    keywords: ['打字', '速度', 'wpm', '练习', '键盘'],
+  },
+  {
+    id: 'bmi',
+    name: 'BMI 与热量计算',
+    category: '换算计算',
+    summary: '按身高体重估算 BMI、基础代谢和每日热量，并给出减脂维持增肌参考。',
+    keywords: ['bmi', '热量', 'bmr', 'tdee', '减肥', '卡路里'],
+  },
 ]
 
 export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用', '换算计算', '效率生活', '时间日期'] as const
