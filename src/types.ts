@@ -15,9 +15,14 @@ export type ToolId =
   | 'jwt'
   | 'hash'
   | 'uuid'
+  | 'mdtable'
+  | 'crop'
+  | 'units'
+  | 'radix'
+  | 'morse'
 
 /** 首页分类，方便按用途筛选工具 */
-export type ToolCategory = '文本处理' | '开发调试' | '图像媒体' | '安全实用'
+export type ToolCategory = '文本处理' | '开发调试' | '图像媒体' | '安全实用' | '换算计算'
 
 /** 每个工具在导航和首页卡片上展示的信息 */
 export interface ToolMeta {

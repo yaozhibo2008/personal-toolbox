@@ -6,17 +6,22 @@ import type { ToolCategory, ToolId } from './types'
 import { CodecTool } from './tools/CodecTool'
 import { ColorTool } from './tools/ColorTool'
 import { CronTool } from './tools/CronTool'
+import { CropTool } from './tools/CropTool'
 import { DiffTool } from './tools/DiffTool'
 import { HashTool } from './tools/HashTool'
 import { ImageTool } from './tools/ImageTool'
 import { JsonTool } from './tools/JsonTool'
 import { JwtTool } from './tools/JwtTool'
 import { MarkdownTool } from './tools/MarkdownTool'
+import { MdTableTool } from './tools/MdTableTool'
+import { MorseTool } from './tools/MorseTool'
 import { PasswordTool } from './tools/PasswordTool'
 import { QrTool } from './tools/QrTool'
+import { RadixTool } from './tools/RadixTool'
 import { RegexTool } from './tools/RegexTool'
 import { TextTool } from './tools/TextTool'
 import { TimestampTool } from './tools/TimestampTool'
+import { UnitTool } from './tools/UnitTool'
 import { UuidTool } from './tools/UuidTool'
 
 /** 根据当前路由渲染对应工具 */
@@ -52,6 +57,16 @@ function renderTool(id: ToolId) {
       return <HashTool />
     case 'uuid':
       return <UuidTool />
+    case 'mdtable':
+      return <MdTableTool />
+    case 'crop':
+      return <CropTool />
+    case 'units':
+      return <UnitTool />
+    case 'radix':
+      return <RadixTool />
+    case 'morse':
+      return <MorseTool />
   }
 }
 

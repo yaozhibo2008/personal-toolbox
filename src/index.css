@@ -658,6 +658,61 @@ td {
   min-width: 0;
 }
 
+.editor-table input,
+.editor-table select {
+  width: 100%;
+  min-width: 88px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  border-radius: 8px;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+}
+
+.crop-stage {
+  position: relative;
+  width: 100%;
+  height: min(62vw, 420px);
+  margin-top: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.crop-image {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: none;
+}
+
+.crop-box {
+  position: absolute;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.38);
+  cursor: move;
+}
+
+.crop-handle {
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid #fff;
+  cursor: nwse-resize;
+}
+
+.morse-hints {
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+
 .menu-btn {
   display: inline-flex;
 }

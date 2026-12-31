@@ -110,6 +110,41 @@ export const TOOLS: ToolMeta[] = [
     summary: '在本地生成随机 UUID v4，或按时间排序的 UUID v7。',
     keywords: ['uuid', 'guid', '唯一', '标识', 'v4', 'v7'],
   },
+  {
+    id: 'mdtable',
+    name: 'Markdown 表格',
+    category: '文本处理',
+    summary: '可视化编辑表格，并生成可直接粘贴的 Markdown 代码。',
+    keywords: ['markdown', '表格', 'csv', 'tsv', 'table'],
+  },
+  {
+    id: 'crop',
+    name: '图片裁剪',
+    category: '图像媒体',
+    summary: '在本地拖动裁剪框，按常见比例导出 PNG / JPEG / WebP。',
+    keywords: ['裁剪', '图片', 'crop', '旋转', '比例'],
+  },
+  {
+    id: 'units',
+    name: '单位换算',
+    category: '换算计算',
+    summary: '长度、重量、温度、面积等常用单位即时互转。',
+    keywords: ['单位', '换算', '长度', '温度', '重量'],
+  },
+  {
+    id: 'radix',
+    name: '进制转换',
+    category: '换算计算',
+    summary: '二、八、十、十六进制互转，也支持自定义进制和大整数。',
+    keywords: ['进制', '二进制', '十六进制', 'bigint', '转换'],
+  },
+  {
+    id: 'morse',
+    name: '摩斯电码',
+    category: '文本处理',
+    summary: '英文和摩斯电码互相翻译，还能在本地播放滴答声。',
+    keywords: ['摩斯', '电码', 'morse', 'sos', '滴答'],
+  },
 ]
 
-export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用'] as const
+export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用', '换算计算'] as const
