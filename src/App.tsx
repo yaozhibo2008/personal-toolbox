@@ -5,13 +5,19 @@ import { useTheme } from './hooks/useTheme'
 import type { ToolCategory, ToolId } from './types'
 import { CodecTool } from './tools/CodecTool'
 import { ColorTool } from './tools/ColorTool'
+import { AudioCutTool } from './tools/AudioCutTool'
+import { BmiTool } from './tools/BmiTool'
 import { CountdownTool } from './tools/CountdownTool'
 import { CronTool } from './tools/CronTool'
 import { CropTool } from './tools/CropTool'
+import { CsvToJsonTool } from './tools/CsvToJsonTool'
 import { DiffTool } from './tools/DiffTool'
+import { FlexPlayTool } from './tools/FlexPlayTool'
+import { GifFramesTool } from './tools/GifFramesTool'
 import { HashTool } from './tools/HashTool'
 import { ImageTool } from './tools/ImageTool'
 import { JsonTool } from './tools/JsonTool'
+import { JsonToCsvTool } from './tools/JsonToCsvTool'
 import { JwtTool } from './tools/JwtTool'
 import { LedgerTool } from './tools/LedgerTool'
 import { LotteryTool } from './tools/LotteryTool'
@@ -24,14 +30,18 @@ import { PwdCheckTool } from './tools/PwdCheckTool'
 import { QrTool } from './tools/QrTool'
 import { RadixTool } from './tools/RadixTool'
 import { RegexTool } from './tools/RegexTool'
+import { RegexVizTool } from './tools/RegexVizTool'
+import { ShadowTool } from './tools/ShadowTool'
 import { SttTool } from './tools/SttTool'
 import { SubnetTool } from './tools/SubnetTool'
 import { TextTool } from './tools/TextTool'
 import { TimestampTool } from './tools/TimestampTool'
 import { TodoTool } from './tools/TodoTool'
+import { TypingTool } from './tools/TypingTool'
 import { TtsTool } from './tools/TtsTool'
 import { UnitTool } from './tools/UnitTool'
 import { UuidTool } from './tools/UuidTool'
+import { WatermarkTool } from './tools/WatermarkTool'
 import { WorldClockTool } from './tools/WorldClockTool'
 
 /** 根据当前路由渲染对应工具 */
@@ -97,6 +107,26 @@ function renderTool(id: ToolId) {
       return <TtsTool />
     case 'stt':
       return <SttTool />
+    case 'watermark':
+      return <WatermarkTool />
+    case 'gifframes':
+      return <GifFramesTool />
+    case 'audiocut':
+      return <AudioCutTool />
+    case 'csv2json':
+      return <CsvToJsonTool />
+    case 'json2csv':
+      return <JsonToCsvTool />
+    case 'regexviz':
+      return <RegexVizTool />
+    case 'shadow':
+      return <ShadowTool />
+    case 'flexplay':
+      return <FlexPlayTool />
+    case 'typing':
+      return <TypingTool />
+    case 'bmi':
+      return <BmiTool />
   }
 }
 
