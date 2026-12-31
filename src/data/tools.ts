@@ -75,6 +75,41 @@ export const TOOLS: ToolMeta[] = [
     summary: '对网址和 Base64 做编码、解码，中文也不会乱码。',
     keywords: ['url', 'base64', '编码', '解码', 'encode'],
   },
+  {
+    id: 'diff',
+    name: '文本对比',
+    category: '文本处理',
+    summary: '把两段文字左右对照，标出新增、删除和改动。',
+    keywords: ['diff', '对比', '差异', '比较', '文本'],
+  },
+  {
+    id: 'cron',
+    name: 'Cron 解析',
+    category: '开发调试',
+    summary: '把定时任务表达式翻译成人话，并列出接下来几次执行时间。',
+    keywords: ['cron', '定时', '表达式', '计划任务', '调度'],
+  },
+  {
+    id: 'jwt',
+    name: 'JWT 解码',
+    category: '安全实用',
+    summary: '在本地拆开 JWT，查看 Header、内容和是否过期。',
+    keywords: ['jwt', 'token', '解码', '过期', 'payload'],
+  },
+  {
+    id: 'hash',
+    name: '哈希计算',
+    category: '安全实用',
+    summary: '给文本或本地文件算 MD5 / SHA 指纹，用来核对内容有没有被改过。',
+    keywords: ['哈希', 'hash', 'md5', 'sha256', '校验'],
+  },
+  {
+    id: 'uuid',
+    name: 'UUID 生成',
+    category: '开发调试',
+    summary: '在本地生成随机 UUID v4，或按时间排序的 UUID v7。',
+    keywords: ['uuid', 'guid', '唯一', '标识', 'v4', 'v7'],
+  },
 ]
 
 export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用'] as const
