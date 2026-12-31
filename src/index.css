@@ -974,3 +974,131 @@ td {
   border-color: var(--accent);
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent);
 }
+
+.rail-wrap {
+  overflow: auto;
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  max-width: 100%;
+}
+
+.rail-svg {
+  display: block;
+  max-width: none;
+}
+
+.rail-box {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+
+.rail-literal { fill: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.rail-charset,
+.rail-shorthand { fill: color-mix(in srgb, var(--mark) 45%, var(--surface)); }
+.rail-anchor { fill: color-mix(in srgb, var(--warn) 16%, var(--surface)); }
+
+.rail-group {
+  fill: color-mix(in srgb, var(--bg-accent) 70%, var(--surface));
+  stroke: var(--line);
+}
+
+.rail-text,
+.rail-caption {
+  fill: var(--ink);
+  font-size: 12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.rail-caption {
+  fill: var(--muted);
+  font-size: 11px;
+}
+
+.rail-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.6;
+}
+
+.rail-dot {
+  fill: var(--accent);
+}
+
+.explain-list {
+  margin: 12px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.explain-list li {
+  overflow-wrap: anywhere;
+}
+
+.explain-list code {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 6px;
+  background: var(--surface-2);
+  border-radius: 6px;
+}
+
+.shadow-stage {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  margin: 12px 0;
+  padding: 24px;
+  background:
+    linear-gradient(45deg, var(--surface-2) 25%, transparent 25%) 0 0 / 16px 16px,
+    linear-gradient(-45deg, var(--surface-2) 25%, transparent 25%) 0 0 / 16px 16px,
+    var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.shadow-card {
+  width: min(240px, 100%);
+  min-height: 96px;
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border-radius: 16px;
+  border: 1px solid var(--line);
+}
+
+.flex-stage {
+  min-height: 220px;
+  margin: 12px 0;
+  padding: 12px;
+  background: var(--surface-2);
+  border: 1px dashed var(--line);
+  border-radius: 16px;
+  overflow: auto;
+  max-width: 100%;
+}
+
+.flex-card {
+  min-width: 88px;
+  min-height: 64px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  display: grid;
+  gap: 4px;
+  text-align: left;
+}
+
+.flex-card small {
+  color: var(--muted);
+}
+
+.flex-card.is-active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent);
+}

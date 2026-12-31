@@ -236,6 +236,41 @@ export const TOOLS: ToolMeta[] = [
     summary: '本地解码音频、查看波形，截取片段后导出 WAV。',
     keywords: ['音频', '剪辑', '波形', 'wav', 'mp3', '裁剪'],
   },
+  {
+    id: 'csv2json',
+    name: 'CSV 转 JSON',
+    category: '开发调试',
+    summary: '把表格 CSV 文本解析成 JSON 数组，支持引号、换行和自定义分隔符。',
+    keywords: ['csv', 'json', '表格', '转换', '分隔符'],
+  },
+  {
+    id: 'json2csv',
+    name: 'JSON 转 CSV',
+    category: '开发调试',
+    summary: '把 JSON 对象数组转成 CSV，嵌套字段会自动扁平化，可加 BOM。',
+    keywords: ['json', 'csv', 'excel', '扁平化', 'bom'],
+  },
+  {
+    id: 'regexviz',
+    name: '正则可视化',
+    category: '开发调试',
+    summary: '把正则画成铁路图，并用中文逐段解释每个符号。',
+    keywords: ['正则', '可视化', '铁路图', 'regex', '拆解'],
+  },
+  {
+    id: 'shadow',
+    name: 'CSS 阴影生成器',
+    category: '开发调试',
+    summary: '可视化调节多层 box-shadow，并复制生成的 CSS。',
+    keywords: ['css', '阴影', 'box-shadow', '卡片', 'inset'],
+  },
+  {
+    id: 'flexplay',
+    name: 'Flex 布局 playground',
+    category: '开发调试',
+    summary: '交互调整 Flex 容器和子项，实时预览并复制 CSS。',
+    keywords: ['flex', '布局', 'flexbox', 'playground', 'css'],
+  },
 ]
 
 export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用', '换算计算', '效率生活', '时间日期'] as const

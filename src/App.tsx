@@ -9,11 +9,14 @@ import { AudioCutTool } from './tools/AudioCutTool'
 import { CountdownTool } from './tools/CountdownTool'
 import { CronTool } from './tools/CronTool'
 import { CropTool } from './tools/CropTool'
+import { CsvToJsonTool } from './tools/CsvToJsonTool'
 import { DiffTool } from './tools/DiffTool'
+import { FlexPlayTool } from './tools/FlexPlayTool'
 import { GifFramesTool } from './tools/GifFramesTool'
 import { HashTool } from './tools/HashTool'
 import { ImageTool } from './tools/ImageTool'
 import { JsonTool } from './tools/JsonTool'
+import { JsonToCsvTool } from './tools/JsonToCsvTool'
 import { JwtTool } from './tools/JwtTool'
 import { LedgerTool } from './tools/LedgerTool'
 import { LotteryTool } from './tools/LotteryTool'
@@ -26,6 +29,8 @@ import { PwdCheckTool } from './tools/PwdCheckTool'
 import { QrTool } from './tools/QrTool'
 import { RadixTool } from './tools/RadixTool'
 import { RegexTool } from './tools/RegexTool'
+import { RegexVizTool } from './tools/RegexVizTool'
+import { ShadowTool } from './tools/ShadowTool'
 import { SttTool } from './tools/SttTool'
 import { SubnetTool } from './tools/SubnetTool'
 import { TextTool } from './tools/TextTool'
@@ -106,6 +111,16 @@ function renderTool(id: ToolId) {
       return <GifFramesTool />
     case 'audiocut':
       return <AudioCutTool />
+    case 'csv2json':
+      return <CsvToJsonTool />
+    case 'json2csv':
+      return <JsonToCsvTool />
+    case 'regexviz':
+      return <RegexVizTool />
+    case 'shadow':
+      return <ShadowTool />
+    case 'flexplay':
+      return <FlexPlayTool />
   }
 }
 

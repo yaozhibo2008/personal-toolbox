@@ -33,6 +33,11 @@ export type ToolId =
   | 'watermark'
   | 'gifframes'
   | 'audiocut'
+  | 'csv2json'
+  | 'json2csv'
+  | 'regexviz'
+  | 'shadow'
+  | 'flexplay'
 
 /** 首页分类，方便按用途筛选工具 */
 export type ToolCategory = '文本处理' | '开发调试' | '图像媒体' | '安全实用' | '换算计算' | '效率生活' | '时间日期'
