@@ -5,6 +5,7 @@ import { useTheme } from './hooks/useTheme'
 import type { ToolCategory, ToolId } from './types'
 import { CodecTool } from './tools/CodecTool'
 import { ColorTool } from './tools/ColorTool'
+import { CountdownTool } from './tools/CountdownTool'
 import { CronTool } from './tools/CronTool'
 import { CropTool } from './tools/CropTool'
 import { DiffTool } from './tools/DiffTool'
@@ -23,11 +24,15 @@ import { PwdCheckTool } from './tools/PwdCheckTool'
 import { QrTool } from './tools/QrTool'
 import { RadixTool } from './tools/RadixTool'
 import { RegexTool } from './tools/RegexTool'
+import { SttTool } from './tools/SttTool'
+import { SubnetTool } from './tools/SubnetTool'
 import { TextTool } from './tools/TextTool'
 import { TimestampTool } from './tools/TimestampTool'
 import { TodoTool } from './tools/TodoTool'
+import { TtsTool } from './tools/TtsTool'
 import { UnitTool } from './tools/UnitTool'
 import { UuidTool } from './tools/UuidTool'
+import { WorldClockTool } from './tools/WorldClockTool'
 
 /** 根据当前路由渲染对应工具 */
 function renderTool(id: ToolId) {
@@ -82,6 +87,16 @@ function renderTool(id: ToolId) {
       return <LedgerTool />
     case 'pwdcheck':
       return <PwdCheckTool />
+    case 'subnet':
+      return <SubnetTool />
+    case 'worldclock':
+      return <WorldClockTool />
+    case 'countdown':
+      return <CountdownTool />
+    case 'tts':
+      return <TtsTool />
+    case 'stt':
+      return <SttTool />
   }
 }
 

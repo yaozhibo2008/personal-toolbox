@@ -25,9 +25,14 @@ export type ToolId =
   | 'todo'
   | 'ledger'
   | 'pwdcheck'
+  | 'subnet'
+  | 'worldclock'
+  | 'countdown'
+  | 'tts'
+  | 'stt'
 
 /** 首页分类，方便按用途筛选工具 */
-export type ToolCategory = '文本处理' | '开发调试' | '图像媒体' | '安全实用' | '换算计算' | '效率生活'
+export type ToolCategory = '文本处理' | '开发调试' | '图像媒体' | '安全实用' | '换算计算' | '效率生活' | '时间日期'
 
 /** 每个工具在导航和首页卡片上展示的信息 */
 export interface ToolMeta {

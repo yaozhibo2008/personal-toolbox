@@ -907,3 +907,12 @@ td {
     padding: 24px;
   }
 }
+
+.countdown-face,
+.clock-time {
+  overflow-wrap: anywhere;
+}
+
+.countdown-face {
+  text-align: center;
+}

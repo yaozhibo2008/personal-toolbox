@@ -180,6 +180,41 @@ export const TOOLS: ToolMeta[] = [
     summary: '本地检测密码强度、信息熵和常见弱点，不会上传。',
     keywords: ['密码', '强度', '检测', '熵', '弱密码'],
   },
+  {
+    id: 'subnet',
+    name: 'IP 子网计算',
+    category: '开发调试',
+    summary: '根据 IPv4 和 CIDR 算出网络地址、广播地址和可用主机。',
+    keywords: ['ip', '子网', 'cidr', '掩码', 'ipv4'],
+  },
+  {
+    id: 'worldclock',
+    name: '世界时钟',
+    category: '时间日期',
+    summary: '同时查看多个城市的当前时间，以及和本地的时差。',
+    keywords: ['时钟', '时区', '世界', '纽约', '伦敦'],
+  },
+  {
+    id: 'countdown',
+    name: '倒计时',
+    category: '时间日期',
+    summary: '支持几分钟的短倒计时，也可以盯着某个目标日期。',
+    keywords: ['倒计时', '计时', '考试', '节日', '提醒'],
+  },
+  {
+    id: 'tts',
+    name: '文字转语音',
+    category: '图像媒体',
+    summary: '调用浏览器本地语音引擎，把文字朗读出来。',
+    keywords: ['朗读', '语音', 'tts', '说话', '合成'],
+  },
+  {
+    id: 'stt',
+    name: '语音转文字',
+    category: '图像媒体',
+    summary: '用浏览器语音识别把说话内容变成文字，不支持时会提示。',
+    keywords: ['语音', '识别', '听写', 'stt', '麦克风'],
+  },
 ]
 
-export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用', '换算计算', '效率生活'] as const
+export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用', '换算计算', '效率生活', '时间日期'] as const
