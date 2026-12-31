@@ -36,6 +36,9 @@ jobs:
 
       - name: 配置 Pages
         uses: actions/configure-pages@v5
+        with:
+          # 仓库若尚未打开 Pages，这里会尝试自动启用 GitHub Actions 发布
+          enablement: true
 
       - name: 上传构建产物
         uses: actions/upload-pages-artifact@v3
