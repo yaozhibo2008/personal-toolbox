@@ -916,3 +916,61 @@ td {
 .countdown-face {
   text-align: center;
 }
+
+.watermark-preview canvas,
+.wave-canvas,
+.gif-stage canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+
+.wave-canvas {
+  height: 140px;
+  margin-top: 8px;
+}
+
+.gif-stage {
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  display: grid;
+  justify-items: center;
+}
+
+.gif-stage canvas {
+  width: min(100%, 420px);
+}
+
+.gif-thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.gif-thumb {
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  border-radius: 12px;
+  padding: 6px;
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+}
+
+.gif-thumb canvas {
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+.gif-thumb.is-active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent);
+}

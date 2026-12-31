@@ -215,6 +215,27 @@ export const TOOLS: ToolMeta[] = [
     summary: '用浏览器语音识别把说话内容变成文字，不支持时会提示。',
     keywords: ['语音', '识别', '听写', 'stt', '麦克风'],
   },
+  {
+    id: 'watermark',
+    name: '图片加水印',
+    category: '图像媒体',
+    summary: '在本地给图片加上文字水印，可调位置、透明度和角度后导出。',
+    keywords: ['水印', '图片', 'watermark', '版权', '文字'],
+  },
+  {
+    id: 'gifframes',
+    name: 'GIF 拆帧预览',
+    category: '图像媒体',
+    summary: '把 GIF 拆成一帧帧画面，可播放、查看延迟并导出 PNG。',
+    keywords: ['gif', '拆帧', '动画', '帧', '预览'],
+  },
+  {
+    id: 'audiocut',
+    name: '音频剪辑',
+    category: '图像媒体',
+    summary: '本地解码音频、查看波形，截取片段后导出 WAV。',
+    keywords: ['音频', '剪辑', '波形', 'wav', 'mp3', '裁剪'],
+  },
 ]
 
 export const CATEGORIES = ['全部', '文本处理', '开发调试', '图像媒体', '安全实用', '换算计算', '效率生活', '时间日期'] as const

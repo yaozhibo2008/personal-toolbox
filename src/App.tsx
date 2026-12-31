@@ -5,10 +5,12 @@ import { useTheme } from './hooks/useTheme'
 import type { ToolCategory, ToolId } from './types'
 import { CodecTool } from './tools/CodecTool'
 import { ColorTool } from './tools/ColorTool'
+import { AudioCutTool } from './tools/AudioCutTool'
 import { CountdownTool } from './tools/CountdownTool'
 import { CronTool } from './tools/CronTool'
 import { CropTool } from './tools/CropTool'
 import { DiffTool } from './tools/DiffTool'
+import { GifFramesTool } from './tools/GifFramesTool'
 import { HashTool } from './tools/HashTool'
 import { ImageTool } from './tools/ImageTool'
 import { JsonTool } from './tools/JsonTool'
@@ -32,6 +34,7 @@ import { TodoTool } from './tools/TodoTool'
 import { TtsTool } from './tools/TtsTool'
 import { UnitTool } from './tools/UnitTool'
 import { UuidTool } from './tools/UuidTool'
+import { WatermarkTool } from './tools/WatermarkTool'
 import { WorldClockTool } from './tools/WorldClockTool'
 
 /** 根据当前路由渲染对应工具 */
@@ -97,6 +100,12 @@ function renderTool(id: ToolId) {
       return <TtsTool />
     case 'stt':
       return <SttTool />
+    case 'watermark':
+      return <WatermarkTool />
+    case 'gifframes':
+      return <GifFramesTool />
+    case 'audiocut':
+      return <AudioCutTool />
   }
 }
 
